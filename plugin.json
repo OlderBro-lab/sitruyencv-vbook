@@ -1,19 +1,19 @@
 {
   "metadata": {
     "name": "Si Truyện CV",
-    "author": "ChatGPT",
+    "author": "ChatGPT for Thái",
     "version": 1,
     "source": "https://sitruyencv.com",
     "regexp": "https://sitruyencv.com/story/.*",
-    "description": "Nguồn Si Truyện CV",
+    "description": "Nguồn Si Truyện CV: tìm kiếm, danh sách truyện, mục lục và đọc chương.",
     "locale": "vi_VN",
     "type": "novel"
   },
   "script": {
-    "home": "src/home.js",
-    "detail": "src/detail.js",
-    "search": "src/search.js",
-    "toc": "src/toc.js",
-    "chap": "src/chap.js"
+    "home": "home.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
   }
 }
