@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "name": "Si Truyện CV",
+    "author": "ChatGPT",
+    "version": 1,
+    "source": "https://sitruyencv.com",
+    "regexp": "https://sitruyencv.com/story/.*",
+    "description": "Nguồn Si Truyện CV",
+    "locale": "vi_VN",
+    "type": "novel"
+  },
+  "script": {
+    "home": "src/home.js",
+    "detail": "src/detail.js",
+    "search": "src/search.js",
+    "toc": "src/toc.js",
+    "chap": "src/chap.js"
+  }
+}
